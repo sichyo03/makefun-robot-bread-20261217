@@ -1,9 +1,10 @@
-"""Proud little baker: write the entry picture to /output/entry.png.
+"""One tiptoe, one enormous lopsided loaf, enormous pride.
 
-The picture is a tiny flour-dusted kitchen robot on tiptoe, both arms
-raised, triumphantly holding a sourdough loaf far bigger than itself
-and leaning hilariously to one side with one bulging bubble. The joke
-lands at a glance: tiny robot, giant crooked loaf, total pride.
+Writes the entry picture to /output/entry.png. The scene: a tiny
+flour-dusted kitchen robot balanced on one tiptoe foot, flour
+handprint on its apron, proudly holding overhead a hilariously
+lopsided sourdough loaf that balloons on one side and droops
+down on the other.
 """
 
 import os
