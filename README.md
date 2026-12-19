@@ -1,16 +1,19 @@
-# makefun-robot-bread-20261217
+# Rose on One Side Only
+
+One image: a tiny earnest kitchen robot, dusted in flour from cheeks to
+apron handprint, tiptoeing with one leg kicked back while proudly
+holding overhead a hilariously lopsided sourdough loaf bigger than
+itself. The boule has a bold scored slash ear; its left half ballooned
+tall while the right half collapsed lower and flatter - it rose on one
+side only, and the little baker could not be prouder. Steam curls from
+the crust against a clean cream studio backdrop so the silhouette reads
+instantly.
+
+![entry](entry.jpg)
 
 [![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/sichyo03/makefun-robot-bread-20261217/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/sichyo03/makefun-robot-bread-20261217/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-
-A tiny flour-dusted kitchen robot balanced on one tiptoe foot, flour handprint on its apron, proudly holding overhead a hilariously lopsided sourdough loaf that balloons huge on one side and droops down on the other. One clear comic idea: tiny robot, crooked giant loaf, total pride.
-
-## Run it
-
-```sh
-python3 main.py
-```
 
 ---
 
